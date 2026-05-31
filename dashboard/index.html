@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+</head>
+
+<body>
+
+  
+<div class="container">
+
+    <!-- ========== SIDEBAR (ASIDE) with CLICKABLE OPTIONS ========== -->
+    <aside id="sideMenu">
+        <div class="top">
+            <div class="logo">
+                <h2>C <span class="danger">Accounting Dashboard</span></h2>
+            </div>
+            <div class="close" id="close_btn">
+                <span class="material-symbols-outlined">close</span>
+            </div>
+        </div>
+
+        <div class="sidebar">
+            <!-- Dashboard Option -->
+            <a href="#" class="active" data-section="dashboard">
+                <span class="material-symbols-outlined">grid_view</span>
+                <h3>Dashboard</h3>
+            </a>
+            <!-- Customer Option -->
+            <a href="#" data-section="customers">
+                <span class="material-symbols-outlined">person_outline</span>
+                <h3>Customer</h3>
+            </a>
+            <!-- Analysis Option -->
+            <a href="#" data-section="analysis">
+                <span class="material-symbols-outlined">insights</span>
+                <h3>Analysis</h3>
+            </a>
+            <!-- Messages Option -->
+            <a href="#" data-section="messages">
+                <span class="material-symbols-outlined">mail_outline</span>
+                <h3>Messages</h3>
+            </a>
+            <!-- Products Option -->
+            <a href="#" data-section="products">
+                <span class="material-symbols-outlined">receipt_long</span>
+                <h3>Products</h3>
+            </a>
+            <!-- Reports Option -->
+            <a href="#" data-section="reports">
+                <span class="material-symbols-outlined">report_gmailerrorred</span>
+                <h3>Reports</h3>
+            </a>
+            <!-- Settings Option -->
+            <a href="#" data-section="settings">
+                <span class="material-symbols-outlined">settings</span>
+                <h3>Settings</h3>
+            </a>
+            <!-- Add Product Option -->
+            <a href="#" data-section="addproduct">
+                <span class="material-symbols-outlined">add</span>
+                <h3>Add Product</h3>
+            </a>
+            <!-- Logout Option -->
+            <a href="#" class="logout" data-section="logout">
+                <span class="material-symbols-outlined">logout</span>
+                <h3>Logout</h3>
+            </a>
+        </div>
+    </aside>
+
+    <!-- ========== MAIN CONTENT - Different sections appear here ========== -->
+    <main id="mainContent">
+        <!-- DASHBOARD SECTION (default visible) -->
+        <div id="dashboard-section" class="dashboard-content content-section active-section">
+            <h1>Dashboard</h1>
+            <div class="date">
+                <input type="date" id="dateInput">
+            </div>
+
+            <!-- Insights Cards -->
+            <div class="insights">
+                <div class="sales">
+                    <span class="material-symbols-outlined">trending_up</span>
+                    <div class="middle">
+                        <div class="left">
+                            <h3>Total Sales</h3>
+                            <h1>$25,024</h1>
+                        </div>
+                        <div class="progress">
+                            <svg><circle cx="38" cy="38" r="36"></circle></svg>
+                            <div class="number"><p>81%</p></div>
+                        </div>
+                    </div>
+                    <small class="text-muted">Last 24 Hours</small>
+                </div>
+                <div class="expenses">
+                    <span class="material-symbols-outlined">local_mall</span>
+                    <div class="middle">
+                        <div class="left">
+                            <h3>Total Expenses</h3>
+                            <h1>$14,160</h1>
+                        </div>
+                        <div class="progress">
+                            <svg><circle cx="38" cy="38" r="36"></circle></svg>
+                            <div class="number"><p>62%</p></div>
+                        </div>
+                    </div>
+                    <small class="text-muted">Last 24 Hours</small>
+                </div>
+                <div class="income">
+                    <span class="material-symbols-outlined">stacked_line_chart</span>
+                    <div class="middle">
+                        <div class="left">
+                            <h3>Total Income</h3>
+                            <h1>$10,864</h1>
+                        </div>
+                        <div class="progress">
+                            <svg><circle cx="38" cy="38" r="36"></circle></svg>
+                            <div class="number"><p>44%</p></div>
+                        </div>
+                    </div>
+                    <small class="text-muted">Last 24 Hours</small>
+                </div>
+            </div>
+
+            <!-- Recent Orders Table -->
+            <div class="recent-order">
+                <h2>Recent Orders</h2>
+                <table>
+                    <thead>
+                        <tr><th>Product Name</th><th>Product Number</th><th>Payment</th><th>Status</th><th>Details</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Mini USB</td><td>45631</td><td>Due</td><td class="warning">Pending</td><td class="primary">View</td></tr>
+                        <tr><td>Keyboard</td><td>78541</td><td>Paid</td><td class="success">Delivered</td><td class="primary">View</td></tr>
+                        <tr><td>Mouse</td><td>36985</td><td>Due</td><td class="warning">Pending</td><td class="primary">View</td></tr>
+                        <tr><td>Monitor</td><td>45210</td><td>Paid</td><td class="success">Delivered</td><td class="primary">View</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- CUSTOMERS SECTION -->
+        <div id="customers-section" class="content-section">
+            <h1 class="section-title">Our Customers</h1>
+            <div class="customers-list">
+                <div class="customer-item"><span class="material-symbols-outlined">person</span><div><h4>John Smith</h4><p>Total Orders: 45</p></div></div>
+                <div class="customer-item"><span class="material-symbols-outlined">person</span><div><h4>Sarah Johnson</h4><p>Total Orders: 32</p></div></div>
+                <div class="customer-item"><span class="material-symbols-outlined">person</span><div><h4>Michael Brown</h4><p>Total Orders: 28</p></div></div>
+                <div class="customer-item"><span class="material-symbols-outlined">person</span><div><h4>Emily Davis</h4><p>Total Orders: 51</p></div></div>
+            </div>
+        </div>
+
+        <!-- ANALYSIS SECTION -->
+        <div id="analysis-section" class="content-section">
+            <h1 class="section-title">Sales Analysis</h1>
+            <div class="info-card"><h3>📊 Monthly Revenue Report</h3><p>This month's revenue increased by 23% compared to last month. Top performing category: Electronics.</p></div>
+            <div class="info-card"><h3>📈 Growth Metrics</h3><p>Customer retention rate: 78% | Average order value: $245 | Conversion rate: 3.2%</p></div>
+        </div>
+
+        <!-- MESSAGES SECTION -->
+        <div id="messages-section" class="content-section">
+            <h1 class="section-title">Messages</h1>
+            <div class="info-card"><h3>📧 New Messages</h3><p>You have 12 unread messages. Latest from support@example.com</p></div>
+            <div class="info-card"><h3>💬 Customer Queries</h3><p>3 pending replies. Average response time: 2.5 hours</p></div>
+        </div>
+
+        <!-- PRODUCTS SECTION -->
+        <div id="products-section" class="content-section">
+            <h1 class="section-title">Our Products</h1>
+            <div class="products-grid">
+                <div class="product-card"><span class="material-symbols-outlined">devices</span><h4>Mini USB</h4><p>$12.99</p></div>
+                <div class="product-card"><span class="material-symbols-outlined">keyboard</span><h4>Keyboard</h4><p>$49.99</p></div>
+                <div class="product-card"><span class="material-symbols-outlined">mouse</span><h4>Wireless Mouse</h4><p>$29.99</p></div>
+                <div class="product-card"><span class="material-symbols-outlined">monitor</span><h4>Monitor 24"</h4><p>$189.99</p></div>
+            </div>
+        </div>
+
+        <!-- REPORTS SECTION -->
+        <div id="reports-section" class="content-section">
+            <h1 class="section-title">Reports</h1>
+            <div class="info-card"><h3>📄 Monthly Report - May 2026</h3><p>Total Sales: $45,230 | Expenses: $12,450 | Net Profit: $32,780</p></div>
+            <div class="info-card"><h3>📊 Quarterly Overview</h3><p>Q2 growth: +18% compared to Q1. Best performing region: North America.</p></div>
+        </div>
+
+        <!-- SETTINGS SECTION -->
+        <div id="settings-section" class="content-section">
+            <h1 class="section-title">Settings</h1>
+            <div class="info-card"><h3>⚙️ Account Preferences</h3><p>Email notifications: ON | Dark mode: Available | Language: English</p></div>
+            <div class="info-card"><h3>🔒 Security</h3><p>Two-factor authentication: Disabled | Last password change: 30 days ago</p></div>
+        </div>
+
+        <!-- ADD PRODUCT SECTION -->
+        <div id="addproduct-section" class="content-section">
+            <h1 class="section-title">Add New Product</h1>
+            <div class="info-card"><h3>➕ Product Form</h3><p>Fill product details: Name, Category, Price, Stock quantity.</p><p style="margin-top:10px"><small>🎯 Feature coming soon - Admin panel integration</small></p></div>
+        </div>
+
+        <!-- LOGOUT SECTION (just a message) -->
+        <div id="logout-section" class="content-section">
+            <h1 class="section-title">Logout</h1>
+            <div class="info-card"><h3>👋 Are you sure?</h3><p>Click confirm to logout from your dashboard.</p><p style="margin-top:10px"><small>🔐 Session will be terminated</small></p></div>
+        </div>
+    </main>
+
+    <!-- ========== RIGHT SECTION ========== -->
+    <div class="right">
+        <div class="top">
+            <button id="menu_bar">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+            <div class="theme-toggler" id="themeToggler">
+                <span class="material-symbols-outlined active">dark_mode</span>
+                <span class="material-symbols-outlined">light_mode</span>
+            </div>
+            <div class="profile">
+                <div class="info">
+                    <p><b>Accounter</b></p>
+                    <p>Admin</p>
+                </div>
+                <div class="profile-photo">
+                    <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="profile">
+                </div>
+            </div>
+        </div>
+
+        <div class="recent_update">
+            <h2>Recent Update</h2>
+            <div class="update">
+                <div class="profile-photo"><img src="https://randomuser.me/api/portraits/women/68.jpg" alt="user"></div>
+                <div class="message"><p><b>Accounter</b> Received new order #ORD-001</p></div>
+            </div>
+            <div class="update">
+                <div class="profile-photo"><img src="https://randomuser.me/api/portraits/men/32.jpg" alt="user"></div>
+                <div class="message"><p><b>John</b> Completed payment $249</p></div>
+            </div>
+        </div>
+
+        <div class="sales_analysis">
+            <h2>Sales Analysis</h2>
+            <div class="item online"><div class="icon"><span class="material-symbols-sharp">shopping_cart</span></div><div class="right_text"><div class="info"><h3>Online Orders</h3><small class="text-muted">Last 24 hours</small></div><h5 class="danger">-17%</h5><h3>3849</h3></div></div>
+            <div class="item offline"><div class="icon"><span class="material-symbols-sharp">store</span></div><div class="right_text"><div class="info"><h3>Offline Orders</h3><small class="text-muted">Last 24 hours</small></div><h5 class="success">+24%</h5><h3>2150</h3></div></div>
+            <div class="item returns"><div class="icon"><span class="material-symbols-sharp">keyboard_return</span></div><div class="right_text"><div class="info"><h3>Returns</h3><small class="text-muted">Last 24 hours</small></div><h5 class="warning">+5%</h5><h3>320</h3></div></div>
+        </div>
+    </div>
+</div
+<script src="script.js"></script>
+
+</body>
+
+</html>
